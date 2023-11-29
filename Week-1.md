@@ -1,4 +1,4 @@
-# Week 1
+
 In de eerste week besefte ik al snel dat mijn niveau te laag was. In week 0 stonden verschillende bronnen om je niveau bij te spijkeren. Daarom heb ik een studentenaccount bij Codecademy aangemaakt en ben ik gestart met het volgen van alle lessen voor Javascript. Aangezien ik al enige ervaring had met HTML en CSS, leken deze op dat moment minder belangrijk. 
 
 Ik heb mijn best gedaan om de lessen bij te houden maar dit was wat lastig omdat ik niet alles begreep van wat er tijdens de lessen werd uitgelegd. Bovendien nam het volgen van de Codecademy-lessen ook veel van mijn tijd in beslag, waardoor ik niet toe kwam aan de opdrachten uit de reguliere lessen. Ik was van plan dat zodra ik Javascript wat meer onder knie zou hebben dit later in te gaan halen.
