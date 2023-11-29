@@ -21,8 +21,8 @@ In deze werkgroep zijn de volgende onderwerpen besproken:
 4. .map().filter().reduce() 
 
 ### Opdrachten donderdag
-* Donderdag 1
-* Donderdag 2
+* [Donderdag 1](https://codepen.io/isabeaujon/pen/MWLqPVz)
+* [Donderdag 2](https://codepen.io/isabeaujon/pen/qBgMJYd)
 
 ## Werkgroep 3 - SVG 
 In deze werkgroep hebben we SVG besproken. Allereerst kregen we de opdracht om ons te verdiepen in de basis van SVG-elementen. Vervolgens moesten we onze eigen emoji gaan namaken.
