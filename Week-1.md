@@ -22,7 +22,7 @@ Daarnaast hebben we onze GitHub-repository opgezet. Daarnaast kregen we nog uitl
 * [Donderdag 2](https://codepen.io/isabeaujon/pen/qBgMJYd)
 
 ## Vrijdag - Werkgroep 3 - SVG 
-In deze werkgroep hebben we SVG besproken. Allereerst kregen we de opdracht om ons te verdiepen in de basis van SVG-elementen. Vervolgens moesten we onze eigen emoji gaan namaken. Ik begon met na maken van een 8 ball, wat met wat moeite is gelukt. Om het toch even wat beter onder de knie te krijgen heb ik nog een cookie nagemaakt. Dit ging gelukkig wel wat makkelijker en het was duidelijk dat ik deze opdracht goed begreep.
+In deze werkgroep hebben we SVG besproken. Allereerst kregen we de opdracht om ons te verdiepen in de basis van SVG-elementen. Vervolgens moesten we onze eigen emoji gaan namaken. Ik begon met na maken van een 8 ball, wat met wat moeite is gelukt. Om het toch even wat beter onder de knie te krijgen heb ik nog een cookie nagemaakt. Dit ging gelukkig wel wat makkelijker en het was duidelijk dat ik deze opdracht goed begreep. Hieronder staat een link naar de code die ervoor is geschreven en daaronder weer een screenshot van de nagemaakte emoji's.
 
 ### Opdracht vrijdag
 * [SVG](https://codepen.io/isabeaujon/pen/BaMYjwO)
