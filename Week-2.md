@@ -31,4 +31,4 @@ Bijvoorbeeld:
 Uiteindelijk heb ik besloten verder te gaan met het idee van levensverwachting. Ik vond het interessant om een visualisatie te creëren die de verschillen tussen bepaalde landen duidelijk in beeld brengt. Bovendien had ik al een dataset gevonden over levensverwachting, terwijl het lastiger was om vergelijkbare data voor de andere onderwerpen te vinden.
 
 ![Schermafbeelding 2024-10-16 om 21 55 23](https://github.com/user-attachments/assets/7e2fd89e-5590-4b50-a0d7-8bd6eea33f06)
-erdag - 
+ 
