@@ -29,3 +29,6 @@ In deze werkgroep hebben we SVG besproken. Allereerst kregen we de opdracht om o
 
 
 ***
+![Schermafbeelding 2024-10-16 om 20 48 08](https://github.com/user-attachments/assets/07a80155-32a9-4210-bd4e-03bc948f8e3d)
+![Schermafbeelding 2024-10-16 om 20 48 06](https://github.com/user-attachments/assets/4c3d6b4e-8f10-4b6a-843a-c675c07f9e2b)
+
