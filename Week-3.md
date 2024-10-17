@@ -1,16 +1,18 @@
 ### Maandag - Werkgroep - Introduction D3.js
-Tijdens deze werkgroep kregen we uitleg over D3.js, een open source javascript library die wordt gebruikt bij het visualiseren van data. 
+Tijdens deze werkgroep kregen we uitleg over D3.js, een open source javascript library die wordt gebruikt bij het visualiseren van data, data-driven documents. Waarom gebruiken we D3? En wat zijn de concepten van D3. Met D3 kun je gegevens aan HTML elementen. koppelen en deze vervolgens aanpassen op basis van de data. 
+Ik vond dit erg handig omdat het voor mij nog vaag was aan het begin hoe we straks die data gaan visualiseren, en daar is D3 voor nodig. Via d3js.org kon je echt van alles vinden, welke visualisaties er zijn en hoe je ze kan maken. Ik vond ook iets over D3-geo, dit leek me interessant omdat het werkt met geografische data en helpt bij het creëren van kaarten. Dit kan ik wellicht gebruiken bij mijn project maar ik zou even moeten checken of dit haalbaar is of te ingewikkeld met mijn kennis.
 
 ### Dinsdag - Opdrachten
 [Opdracht 1 - Data Visualisation with D3](https://www.freecodecamp.org/learn/data-visualization/#data-visualization-with-d3)
 
 Opdracht 2 - JSON APIs and AJAX
-Ik ben begonnen aan de eerste opdracht. In het begin werden de verschillende methodes uitgelegd dit ging nog wel goed. Ik liep nog vast bij de opdracht 'Add Classes with D3'. Hierbij werden nog wel wat javascript termen gebruikt die ik nog niet begreep. Dus ik besloot verder te gaan met mijn Javascript cursus op Codecademy en deze opdracht dan later af te ronden.
+Ik ben begonnen aan de eerste opdracht. In het begin werden de verschillende methodes uitgelegd dit ging nog wel goed. Ik liep vast bij de opdracht 'Add Classes with D3'. Hierbij werden nog wel wat javascript termen gebruikt die ik nog niet begreep. Dus ik besloot verder te gaan met mijn Javascript cursus op Codecademy en deze opdracht dan later af te ronden.
 
-
-Artikel - Finding Visualizations by Curran Kelleher
-/Notes toevoegen
+## Woensdag - Werkgroep - Converting data with scales
+In deze werkgroep werd er verteld over de verschillende schalen in D3, en over de x en y as. Er werd onder andere verteld dat scales je helpen te berekenen hoe groot elementen moeten zijn, zo heb je een time scale, clamping scale en color scale. Uiteindelijk hebben we gekeken naar codepen waarin deze schalen met elkaar werden gecombineerd.
 
 
 ### Vrijdag - Werkgroep - Data visualisation
 Deze werkgroep werd gegeven door Robert Spier, oud docent van CMD. Hij legde wat uit over filters. Het was een hele interessant les maar wel lastig om te volgen omdat er veel termen werden gebruikt die ik nog niet begreep.
+
+Deze week heb ik ook mijn HTML certificaat gehaald. Met HTML was ik wel wat meer bekend dus dit was meer bedoeld als een opfris cursus. Ook ben ik nu halverwege met mijn Javascript curses!🙂[Schermafbeelding 2024-10-17 om 11 19 34](https://github.com/user-attachments/assets/7b2a5c43-6582-4c6e-8756-4c8831fc9473)
