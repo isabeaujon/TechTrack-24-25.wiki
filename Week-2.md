@@ -6,8 +6,8 @@ Deze les werd gegeven door Danny. Hij vertelde hoe je een boilerplate kan opzett
 
 ### Dinsdag - Opdracht
 Ik had best wat moeite met het vinden van datasets en datavisualisaties. Vooral omdat de datasets niet altijd openbaar zijn en het soms lastig is om het aan te vragen. Ook komt het in verschillende vormen: JSON, XML en CSV. Toch bleef ik het analyseren omdat ik zo ook een duidelijker beeld kreeg.
-Hieronder een aantal links naar datasets en visualisaties die ik heb bekeken:
 
+Hieronder een aantal links naar datasets en visualisaties die ik heb bekeken:
 https://d3-graph-gallery.com/bubblemap.html
 https://d3-graph-gallery.com/choropleth.html
 https://d3-graph-gallery.com/circular_barplot.html
