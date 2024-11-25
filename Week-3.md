@@ -9,7 +9,7 @@ Ik vond dit erg handig omdat het voor mij nog vaag was aan het begin hoe we stra
 Opdracht 2 - JSON APIs and AJAX
 
 Ik ben begonnen aan de eerste opdracht. In het begin werden de verschillende methodes uitgelegd dit ging nog wel goed. Ik liep vast bij de opdracht 'Add Classes with D3'. Hierbij werden nog wel wat javascript termen gebruikt die ik nog niet begreep. Dus ik besloot verder te gaan met mijn Javascript cursus op Codecademy en deze opdracht dan later af te ronden.
-![Schermafbeelding 2024-11-25 om 14 00 44](https://github.com/user-attachments/assets/0e01fd20-0c1e-4c8d-afcd-114a878ee51f)
+![Schermafbeelding 2024-11-25 om 14 26 29](https://github.com/user-attachments/assets/5d0cba3d-ebd7-4b1f-ab02-21b8fb621af1)
 
 
 ### Woensdag - Werkgroep - Converting data with scales
@@ -19,4 +19,5 @@ In deze werkgroep werd er verteld over de verschillende schalen in D3, en over d
 ### Vrijdag - Werkgroep - Data visualisation
 Deze werkgroep werd gegeven door Robert Spier, oud docent van CMD. Hij legde wat uit over filters. Het was een hele interessant les maar wel lastig om te volgen omdat er veel termen werden gebruikt die ik nog niet begreep.
 
-Deze week heb ik ook mijn HTML & Javascript certificaat gehaald. Met HTML was ik wel wat meer bekend dus dit was meer bedoeld als een opfris cursus. De Javascript cursus was wel iets lastiger, maar via Codecademy echt goed te doen. Codecademy gaf verschillende lessen waarbij je opdrachten kon maken en een project. Ik denk dat het oefenen van deze onderwerpen de beste manier is om het te leren!🙂[Schermafbeelding 2024-10-17 om 11 19 34](https://github.com/user-attachments/assets/7b2a5c43-6582-4c6e-8756-4c8831fc9473)
+Deze week heb ik ook mijn HTML & Javascript certificaat gehaald. Met HTML was ik wel wat meer bekend dus dit was meer bedoeld als een opfris cursus. De Javascript cursus was wel iets lastiger, maar via Codecademy echt goed te doen. Codecademy gaf verschillende lessen waarbij je opdrachten kon maken en een project. Ik denk dat het oefenen van deze onderwerpen de beste manier is om het te leren!🙂
+![Schermafbeelding 2024-11-25 om 14 00 44](https://github.com/user-attachments/assets/0e01fd20-0c1e-4c8d-afcd-114a878ee51f)
