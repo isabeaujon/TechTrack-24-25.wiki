@@ -5,9 +5,12 @@ Ik vond dit erg handig omdat het voor mij nog vaag was aan het begin hoe we stra
 ### Dinsdag - Opdrachten
 [Opdracht 1 - Data Visualisation with D3](https://www.freecodecamp.org/learn/data-visualization/#data-visualization-with-d3)
 
+
 Opdracht 2 - JSON APIs and AJAX
 
 Ik ben begonnen aan de eerste opdracht. In het begin werden de verschillende methodes uitgelegd dit ging nog wel goed. Ik liep vast bij de opdracht 'Add Classes with D3'. Hierbij werden nog wel wat javascript termen gebruikt die ik nog niet begreep. Dus ik besloot verder te gaan met mijn Javascript cursus op Codecademy en deze opdracht dan later af te ronden.
+![Schermafbeelding 2024-11-25 om 14 00 44](https://github.com/user-attachments/assets/0e01fd20-0c1e-4c8d-afcd-114a878ee51f)
+
 
 ### Woensdag - Werkgroep - Converting data with scales
 In deze werkgroep werd er verteld over de verschillende schalen in D3, en over de x en y as. Er werd onder andere verteld dat scales je helpen te berekenen hoe groot elementen moeten zijn, zo heb je een time scale, clamping scale en color scale. Uiteindelijk hebben we gekeken naar codepen waarin deze schalen met elkaar werden gecombineerd.
