@@ -1,6 +1,6 @@
 ### Maandag - Werkgroep - Introduction D3.js
 Tijdens deze werkgroep kregen we uitleg over D3.js, een open source javascript library die wordt gebruikt bij het visualiseren van data, data-driven documents. Waarom gebruiken we D3? En wat zijn de concepten van D3. Met D3 kun je gegevens aan HTML elementen. koppelen en deze vervolgens aanpassen op basis van de data. 
-Ik vond dit erg handig omdat het voor mij nog vaag was aan het begin hoe we straks die data gaan visualiseren, en daar is D3 voor nodig. Via d3js.org kon je echt van alles vinden, welke visualisaties er zijn en hoe je ze kan maken. Ik vond ook iets over D3-geo, dit leek me interessant omdat het werkt met geografische data en helpt bij het creëren van kaarten. Dit kan ik wellicht gebruiken bij mijn project maar ik zou even moeten checken of dit haalbaar is of te ingewikkeld met mijn kennis.
+Ik vond dit erg handig omdat het voor mij nog vaag was aan het begin hoe we straks die data gaan visualiseren, en daar is D3 voor nodig. Via d3js.org kon je echt van alles vinden, welke visualisaties er zijn en hoe je ze kan maken. Ik vond ook iets over D3-geo, dit leek me interessant omdat het werkt met geografische data en helpt bij het creëren van kaarten. Dit kan ik wellicht gebruiken bij mijn project maar ik zou even moeten checken of dit haalbaar is en of het niet te ingewikkeld met mijn kennis.
 
 ### Dinsdag - Opdrachten
 [Opdracht 1 - Data Visualisation with D3](https://www.freecodecamp.org/learn/data-visualization/#data-visualization-with-d3)
