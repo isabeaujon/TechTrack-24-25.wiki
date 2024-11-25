@@ -1,7 +1,9 @@
 Welkom op mijn TechTrack 24-25 wiki! 🙋🏽‍♀️
 
+## Introductie
 Hallo! Op deze pagina vind je een overzicht van mijn werkzaamheden en het proces dat heeft geleid tot het eindresultaat. Ik deel de uitdagingen waar ik tegenaan ben gelopen en hoe ik deze heb opgelost. Vorig jaar heb ik deze minor ook gevolgd, maar omdat ik weinig ervaring had met programmeren bleek het een te grote uitdaging. Daarom probeer ik het dit jaar opnieuw.
 
+## Mijn ervaring van vorig jaar
 Tijdens mijn eerste poging heb ik geprobeerd zoveel mogelijk bij te lopen met de lessen, terwijl ik daarnaast een aantal cursussen volgde. Ik heb de cursussen HTML en JavaScript afgerond en hiervoor een certificaat behaald. De cursus CSS ben ik begonnen, maar ik heb besloten deze voorlopig niet af te ronden, omdat ik daar al voldoende kennis van heb.
 
 ![Schermafbeelding 2024-11-25 om 14 00 44](https://github.com/user-attachments/assets/d80a470e-b260-4a94-be5d-ab90481a927a)
