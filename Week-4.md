@@ -8,7 +8,7 @@ Daarnaast begreep ik niet helemaal meer wat libraries, frameworks en bundlers pr
 **Svelte** = Hier bouw je je dashboard mee, svelte componenten nodig om het interactief te maken. -> Binnenin een svelte component kan je kepler gebruiken om een kaart te maken. <br>
 **Kepler** = Een library waarmee je interactieve kaarten kunt maken.
 
-### Dataset
+## Dataset
 De dataset die ik vorig jaar had gevonden, was nog steeds beschikbaar. Ik heb deze gedownload en in Excel opgeschoond. Er waren twee kolommen: "indicator name" en "indicator code", die voor alle 250 landen hetzelfde waren. Ik heb besloten deze kolommen te verwijderen om het overzicht te behouden. In de dataset stond de gemiddelde leeftijd per land per jaar, van 1960 tot 2022. Sommige landen hadden geen leeftijdsgegevens, dus die heb ik ook verwijderd. <br>
 ![Schermafbeelding 2024-11-25 om 14 41 48](https://github.com/user-attachments/assets/16ca73da-f427-4145-8e12-458d91b8bdfd) 
 
