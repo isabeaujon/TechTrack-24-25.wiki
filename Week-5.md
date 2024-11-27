@@ -20,15 +20,19 @@ De kaart lijkt problemen te hebben bij het laden, alsof hij niet volledig wordt 
 
 De data verschijnt niet op de kaart. Ik moet uitzoeken waardoor dit komt voordat ik verder ga met andere functionaliteiten. 
 
-### Oplossen: Beweging op de kaart beperken:
-Wat ik al eerder zei kon je over de kaart heen gaan zover je wou, en ook heel erg ver inzoomen. Ik vond dit niet nodig voor mijn visualisatie en de data die ik ga laten zien. Daarom heb ik een: _minZoom: 2 en maxZoom: 4_ toegevoegd. Daarnaast heb ik ook _dragging: false_. Zodat de gebruiker niet de kaart steeds kan ronddraaien, maar het gewoon vast staat.
+
+## Oplossing huidige problemen
 
 
-### Oplossen: Volledige kaart tonen:
+### Beweging op de kaart beperken:
+Wat ik al eerder zei kon je over de kaart heen gaan zover je wou, en ook heel erg ver inzoomen. Ik vond dit niet nodig voor mijn visualisatie en de data die ik ga laten zien. Daarom heb ik een: _minZoom: 2 en maxZoom: 4_ toegevoegd. Daarnaast heb ik ook _dragging: false_ toegevoegd. Zodat de gebruiker niet de kaart steeds kan ronddraaien, maar het gewoon vast staat.
+
+
+### Volledige kaart tonen:
 In eerste instantie dacht ik dat het aan mijn internetverbinding lag. Daarom inspecteerde ik de pagina om te zien of er meldingen verschenen bij 'Network', maar dat bleek niet het geval te zijn. Vervolgens controleerde ik of alles correct was gelinkt en probeerde ik het in een andere browser. Uiteindelijk keek ik of ik het CSS-bestand van Leaflet wel had geïmporteerd, en dat bleek niet zo te zijn. Nadat ik dat had gedaan, werd de kaart volledig weergegeven!
 
 
-### Oplossen Data weergeven:
+### Data weergeven:
 Hier ben ik wel even mee bezig geweest, omdat alles op het eerste oog er goed uitzag. Toen ben ik gaan kijken naar mijn CSV bestand en zag ik dat het ; gebruikt als scheidingstekens, en ik had aangegeven dat het moest werken met , als scheidingsteken. Dit heb ik aangepast en ik zag data in de kaart. Nog niet hoe ik het wil maar dit is een begin.
 <img width="1171" alt="Schermafbeelding 2024-11-27 om 18 44 52" src="https://github.com/user-attachments/assets/f11d370c-23cc-420b-b277-8a01f0297a2c">
 
