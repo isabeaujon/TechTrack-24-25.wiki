@@ -22,8 +22,10 @@ Daarnaast bevatte de dataset geen coördinaten, terwijl deze wel nodig zijn om d
 
 ## Begonnen met de code
 Nadat ik alles had ingesteld wou ik mijn project kunnen volgen in de localhost, zodat ik kon meekijken met wat ik deed. Alleen zodra ik npm run dev in de terminal typte kreeg ik allemaal errors en lukte het niet om te openen. Ik wist niet of het lag aan de installatie die ik had gedaan vorig jaar of door Kepler.gl wat ik had geinstalleerd. Maar na dubbel checken of alles goed stond en het toen nog steeds niet werkt heb ik besloten het helemaal opnieuw te doen. 
+<img width="593" alt="Schermafbeelding 2024-11-25 om 11 38 43" src="https://github.com/user-attachments/assets/2d573066-4f1d-4766-9b8c-9602ec45a343">
+<img width="213" alt="Schermafbeelding 2024-11-25 om 11 41 22" src="https://github.com/user-attachments/assets/595db230-0c61-4905-8ded-73430777207e">
 
-Ik besloot online op zoek te gaan naar informatie over Kepler.gl om me er beter in te verdiepen, in plaats van het simpelweg te installeren en maar te hopen op het beste. Al snel ontdekte ik dat Kepler.gl nauw samenwerkt met React, wat behoorlijk complex kan zijn. Daarom besloot ik te zoeken naar een eenvoudiger alternatief voor het maken van kaarten.
+Ik besloot online op zoek te gaan naar informatie over Kepler.gl om me er beter in te verdiepen, in plaats van het simpelweg te installeren en maar te hopen op het beste. Al snel ontdekte ik dat Kepler.gl nauw samenwerkt met React, wat behoorlijk complex kan zijn. Ik dacht dat ik React goed had geïnstalleerd maar dat bleek niet het geval te zijn. Omdat ik al zo lang bezig was met het oplossen hiervan heb ik besloten om verder te zoeken naar een eenvoudiger alternatief voor het maken van kaarten.
 
 Tijdens mijn zoektocht stuitte ik op Deck.gl en Leaflet, die beide goed geïntegreerd kunnen worden in SvelteKit. Dit maakte de installatie een stuk eenvoudiger. Vervolgens onderzocht ik welke oplossing het beste bij mijn project zou passen. Ik las dat [Deck.gl](http://deck.gl/) vooral geschikt is voor geavanceerde visualisaties en 3D-weergaven, iets wat ik niet nodig heb. Voor mijn doel, een eenvoudige kaart bleek Leaflet de beste keuze te zijn.
 
