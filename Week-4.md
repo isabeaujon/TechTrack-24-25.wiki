@@ -3,10 +3,10 @@ Eerst had ik een gesprek met Laura om te bespreken hoe ik dit het beste kon aanp
 
 Mijn installatie van Svelte zou al klaar moeten zijn, aangezien ik dat vorig jaar had gedaan. Toch moest ik mezelf weer even in die omgeving inwerken, aangezien ik vergeten was wat ik destijds precies had gedaan. Dus ben ik door de bestanden in de map gegaan om te kijken wat er allemaal stond.
 
-Daarnaast begreep ik niet helemaal meer wat libraries, frameworks en bundlers precies waren. Voordat ik begon met het schrijven van mijn code, wilde ik eerst een goed overzicht hebben van alle mappen, de gebruikte software en hoe alles met elkaar samenwerkt.
-Vite = Je basisgereedschap -> Heeft een svelte plugin
-Svelte = Hier bouw je je dashboard mee, svelte componenten nodig om het interactief te maken. -> Binnenin een svelte component kan je kepler gebruiken om een kaart te maken.
-Kepler = Een library waarmee je interactieve kaarten kunt maken.
+Daarnaast begreep ik niet helemaal meer wat libraries, frameworks en bundlers precies waren. Voordat ik begon met het schrijven van mijn code, wilde ik eerst een goed overzicht hebben van alle mappen, de gebruikte software en hoe alles met elkaar samenwerkt. <br>
+**Vite** = Basisgereedschap -> Heeft een svelte plugin. <br>
+**Svelte** = Hier bouw je je dashboard mee, svelte componenten nodig om het interactief te maken. -> Binnenin een svelte component kan je kepler gebruiken om een kaart te maken. <br>
+**Kepler** = Een library waarmee je interactieve kaarten kunt maken.
 
 ### Dataset
 De dataset die ik vorig jaar had gevonden, was nog steeds beschikbaar. Ik heb deze gedownload en in Excel opgeschoond. Er waren twee kolommen: "indicator name" en "indicator code", die voor alle 250 landen hetzelfde waren. Ik heb besloten deze kolommen te verwijderen om het overzicht te behouden. In de dataset stond de gemiddelde leeftijd per land per jaar, van 1960 tot 2022. Sommige landen hadden geen leeftijdsgegevens, dus die heb ik ook verwijderd. <br>
@@ -18,3 +18,16 @@ Daarnaast bevatte de dataset geen coördinaten, terwijl deze wel nodig zijn om d
 ![Schermafbeelding 2024-11-25 om 14 49 21](https://github.com/user-attachments/assets/b65b46e5-4dc8-4848-87d2-3cb480663bbc)
 
 ![Schermafbeelding 2024-11-25 om 14 51 52](https://github.com/user-attachments/assets/4ffff481-fba5-4b47-852e-eec14cfe01e6)
+
+
+## Begonnen met de code
+Nadat ik alles had ingesteld wou ik mijn project kunnen volgen in de localhost, zodat ik kon meekijken met wat ik deed. Alleen zodra ik npm run dev in de terminal typte kreeg ik allemaal errors en lukte het niet om te openen. Ik wist niet of het lag aan de installatie die ik had gedaan vorig jaar of door Kepler.gl wat ik had geinstalleerd. Maar na dubbel checken of alles goed stond en het toen nog steeds niet werkt heb ik besloten het helemaal opnieuw te doen. 
+
+Ik besloot online op zoek te gaan naar informatie over Kepler.gl om me er beter in te verdiepen, in plaats van het simpelweg te installeren en maar te hopen op het beste. Al snel ontdekte ik dat Kepler.gl nauw samenwerkt met React, wat behoorlijk complex kan zijn. Daarom besloot ik te zoeken naar een eenvoudiger alternatief voor het maken van kaarten.
+
+Tijdens mijn zoektocht stuitte ik op Deck.gl en Leaflet, die beide goed geïntegreerd kunnen worden in SvelteKit. Dit maakte de installatie een stuk eenvoudiger. Vervolgens onderzocht ik welke oplossing het beste bij mijn project zou passen. Ik las dat [Deck.gl](http://deck.gl/) vooral geschikt is voor geavanceerde visualisaties en 3D-weergaven, iets wat ik niet nodig heb. Voor mijn doel, een eenvoudige kaart bleek Leaflet de beste keuze te zijn.
+
+Aangezien Kepler.gl en React niet meer nodig waren, besloot ik deze te verwijderen met het volgende commando:
+npm uninstall [kepler.gl](http://kepler.gl/) react react-dom.
+
+
