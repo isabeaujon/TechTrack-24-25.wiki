@@ -21,7 +21,7 @@ De kaart lijkt problemen te hebben bij het laden, alsof hij niet volledig wordt 
 De data verschijnt niet op de kaart. Ik moet uitzoeken waardoor dit komt voordat ik verder ga met andere functionaliteiten. 
 
 ### Beweging op de kaart beperken:
-Wat ik al eerder zei kon je over de kaart heen gaan zover je wou, en ook heel erg ver inzoomen. Ik vond dit niet nodig voor mijn visualisatie en de data die ik ga laten zien. Daarom heb ik een:_ minZoom: 2 en maxZoom: 4 _toegevoegd. Daarnaast heb ik ook _dragging: false_. Zodat de gebruiker niet de kaart steeds kan ronddraaien, maar het gewoon vast staat.
+Wat ik al eerder zei kon je over de kaart heen gaan zover je wou, en ook heel erg ver inzoomen. Ik vond dit niet nodig voor mijn visualisatie en de data die ik ga laten zien. Daarom heb ik een: _ minZoom: 2 en maxZoom: 4 _ toegevoegd. Daarnaast heb ik ook _dragging: false_. Zodat de gebruiker niet de kaart steeds kan ronddraaien, maar het gewoon vast staat.
 
 
 ### Volledige kaart tonen:
