@@ -27,6 +27,7 @@ Nadat ik alles had ingesteld wou ik mijn project kunnen volgen in de localhost, 
 
 Ik besloot online op zoek te gaan naar informatie over Kepler.gl om me er beter in te verdiepen, in plaats van het simpelweg te installeren en maar te hopen op het beste. Al snel ontdekte ik dat Kepler.gl nauw samenwerkt met React, wat behoorlijk complex kan zijn. Ik dacht dat ik React goed had geïnstalleerd maar dat bleek niet het geval te zijn. Omdat ik al zo lang bezig was met het oplossen hiervan heb ik besloten om verder te zoeken naar een eenvoudiger alternatief voor het maken van kaarten.
 
+## Alternatief voor Kepler.gl zoeken
 Tijdens mijn zoektocht stuitte ik op Deck.gl en Leaflet, die beide goed geïntegreerd kunnen worden in SvelteKit. Dit maakte de installatie een stuk eenvoudiger. Vervolgens onderzocht ik welke oplossing het beste bij mijn project zou passen. Ik las dat [Deck.gl](http://deck.gl/) vooral geschikt is voor geavanceerde visualisaties en 3D-weergaven, iets wat ik niet nodig heb. Voor mijn doel, een eenvoudige kaart bleek Leaflet de beste keuze te zijn.
 
 Aangezien Kepler.gl en React niet meer nodig waren, besloot ik deze te verwijderen met het volgende commando:
