@@ -1,5 +1,5 @@
-## Eerste problemen
-Deze week ben ik weer verder gegaan met het schrijven van de code. Ik vond het handig om tijdens het schrijven mee te kunnen kijken in de localhost. Maar ook kreeg ik vaak meldingen en lukte het niet om iets te bekijken. Het waren vaak lange teksten dus heb ik met behulp van chatGPT de meldingen ontcijfert. Ik heb toen dubbel gecheckt of de import goed gelinkt was op de pagina's. Daarna was dit gelukkig opgelost.
+## Eerste problemen - Kaart
+Deze week ben ik weer verder gegaan met het schrijven van de code en begonnen met het maken van de kaart. Ik vond het handig om tijdens het schrijven mee te kunnen kijken in de localhost. Maar ook kreeg ik vaak meldingen en lukte het niet om iets te bekijken. Het waren vaak lange teksten dus heb ik met behulp van chatGPT de meldingen ontcijfert. Ik heb toen dubbel gecheckt of de import goed gelinkt was op de pagina's. Daarna was dit gelukkig opgelost.
 ![Schermafbeelding 2024-11-27 om 14 35 45](https://github.com/user-attachments/assets/cee06d91-d073-4d68-abd6-132940a5fceb)
 
 
@@ -29,5 +29,14 @@ In eerste instantie dacht ik dat het aan mijn internetverbinding lag. Daarom ins
 
 
 ### Oplossen Data weergeven:
-Nog niet gelukt..
+Hier ben ik wel even mee bezig geweest, omdat alles op het eerste oog er goed uitzag. Toen ben ik gaan kijken naar mijn CSV bestand en zag ik dat het ; gebruikt als scheidingstekens, en ik had aangegeven dat het moest werken met , als scheidingsteken. Dit heb ik aangepast en ik zag data in de kaart. Nog niet hoe ik het wil maar dit is een begin.
+<img width="1171" alt="Schermafbeelding 2024-11-27 om 18 44 52" src="https://github.com/user-attachments/assets/f11d370c-23cc-420b-b277-8a01f0297a2c">
+
+
+
+
+## Barchart
+Op aanraden van Laura heb ik de barChart gewoon gemaakt met svelte. Ik heb gekeken op de site van Svelte, waarbij ik gebruik heb gemaakt van een aantal voorbeelden:
+https://svelte.dev/playground/bar-chart?version=5.2.9
+https://svelte.dev/playground/75f0f9ca5eef47a6981bfca7937c8071?version=5.2.9
 
