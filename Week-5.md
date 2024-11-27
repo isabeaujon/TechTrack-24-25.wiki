@@ -9,13 +9,25 @@ Toen stuitte ik op een nieuw probleem: de kaart werd op een vreemde manier gelad
 ### Huidige uitdagingen:
 
 **Beweging op de kaart beperken:**
+
 Het was mogelijk om helemaal over de kaart te navigeren en in- en uitzoomen. Dit ziet er vreemd uit, vooral bij maximaal uitzoomen, waar je meerdere wereldkaarten naast elkaar ziet. Ik wil dit beperken tot een logischer zoom- en het verplaatsen beperken.<br>
 
 **Volledige kaart tonen:**
+
 De kaart lijkt problemen te hebben bij het laden, alsof hij niet volledig wordt weergegeven. Ik zou verder moeten uitzoeken waardoor dit komt, alles lijkt wel goed gelinkt. <br>
 
 **Data weergeven:**
+
 De data verschijnt niet op de kaart. Ik moet uitzoeken waardoor dit komt voordat ik verder ga met andere functionaliteiten. 
 
 ### Beweging op de kaart beperken:
+Wat ik al eerder zei kon je over de kaart heen gaan zover je wou, en ook heel erg ver inzoomen. Ik vond dit niet nodig voor mijn visualisatie en de data die ik ga laten zien. Daarom heb ik een:_ minZoom: 2 en maxZoom: 4 _toegevoegd. Daarnaast heb ik ook _dragging: false_. Zodat de gebruiker niet de kaart steeds kan ronddraaien, maar het gewoon vast staat.
+
+
+### Volledige kaart tonen:
+In eerste instantie dacht ik dat het aan mijn internetverbinding lag. Daarom inspecteerde ik de pagina om te zien of er meldingen verschenen bij 'Network', maar dat bleek niet het geval te zijn. Vervolgens controleerde ik of alles correct was gelinkt en probeerde ik het in een andere browser. Uiteindelijk keek ik of ik het CSS-bestand van Leaflet wel had geïmporteerd, en dat bleek niet zo te zijn. Nadat ik dat had gedaan, werd de kaart volledig weergegeven!
+
+
+### Data weergeven:
+Nog niet gelukt..
 
