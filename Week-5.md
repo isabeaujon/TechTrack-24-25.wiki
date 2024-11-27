@@ -39,8 +39,3 @@ Hier ben ik wel even mee bezig geweest, omdat alles op het eerste oog er goed ui
 
 
 
-## Barchart
-Op aanraden van Laura heb ik de barChart gewoon gemaakt met svelte. Ik heb gekeken op de site van Svelte, waarbij ik gebruik heb gemaakt van een aantal voorbeelden:
-https://svelte.dev/playground/bar-chart?version=5.2.9
-https://svelte.dev/playground/75f0f9ca5eef47a6981bfca7937c8071?version=5.2.9
-
