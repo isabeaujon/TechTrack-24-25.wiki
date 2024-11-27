@@ -16,3 +16,6 @@ De kaart lijkt problemen te hebben bij het laden, alsof hij niet volledig wordt 
 
 **Data weergeven:**
 De data verschijnt niet op de kaart. Ik moet uitzoeken waardoor dit komt voordat ik verder ga met andere functionaliteiten. 
+
+### Beweging op de kaart beperken:
+
