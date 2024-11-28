@@ -33,4 +33,6 @@ Tijdens mijn zoektocht stuitte ik op Deck.gl en Leaflet, die beide goed geïnteg
 Aangezien Kepler.gl en React niet meer nodig waren, besloot ik deze te verwijderen met het volgende commando:
 npm uninstall [kepler.gl](http://kepler.gl/) react react-dom.
 
+Nu dit staat wil ik beginnen met het maken van de kaart, ik denk dat ik hier het meeste tijd aan kwijt ben. Dus wil zorgen dat dat eerst in orde is.
+
 
