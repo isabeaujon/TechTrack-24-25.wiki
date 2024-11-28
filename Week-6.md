@@ -34,7 +34,8 @@ Het volgende probleem was dat de namen horizontaal stonden en daardoor over elka
 ### Geen schaal voor de levensverwachting
 Er was eigenlijk geen optie om de leeftijd uit te lezen. Deze wou ik dan ook graag toevoegen. Ik heb hiervoor het voorbeeld gebruikt die ik hier boven aan al had toegevoegd, van de Svelte playground. Daarnaast heb ik ook het getal per staaf erboven gezet, omdat als je helemaal door scrolt de schaal wegvalt. Het kwam toen alleen als volgt er boven te staan: 77.43414634. Dit is natuurlijk veelste lang, hiervoor heb ik _Math.round()_ gebruikt in de years.forEach functie.
 
-![Schermafbeelding 2024-11-28 om 19 21 13](https://github.com/user-attachments/assets/b2b97c35-e462-45d8-9d2f-ab6c63e26ebd)
+![Schermafbeelding 2024-11-28 om 19 58 27](https://github.com/user-attachments/assets/49468b0b-06fc-4cb6-866b-c3562da282b5)
+
 
 
 Dit was al een stuk beter maar toch waren er nog puntjes die anders konden:
