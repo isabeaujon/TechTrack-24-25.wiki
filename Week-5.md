@@ -33,7 +33,7 @@ In eerste instantie dacht ik dat het aan mijn internetverbinding lag. Daarom ins
 
 
 ### Data weergeven:
-Hier ben ik wel even mee bezig geweest, omdat alles op het eerste oog er goed uitzag. Toen ben ik gaan kijken naar mijn CSV bestand en zag ik dat het ; gebruikt als scheidingstekens, en ik had aangegeven dat het moest werken met , als scheidingsteken. Dit heb ik aangepast en ik zag data in de kaart. Nog niet hoe ik het wil maar dit is een begin.
+Hier ben ik wel even mee bezig geweest, omdat alles op het eerste oog er goed uitzag en het een al een lange code was. Toen ben ik gaan kijken naar mijn CSV bestand en zag ik dat het **;** gebruikt als scheidingstekens, en ik had aangegeven dat het moest werken met **,** als scheidingsteken. Dit was heel simpel om aan te passen en daarna zag ik de data in de kaart. Het verschijnt nu als stipjes op de kaart en ik wil eigenlijk dat het hele land gekleurd is, dit is iets waar ik volgende week verder naar wil kijken.
 <img width="1171" alt="Schermafbeelding 2024-11-27 om 18 44 52" src="https://github.com/user-attachments/assets/f11d370c-23cc-420b-b277-8a01f0297a2c">
 
 
