@@ -37,5 +37,8 @@ Hier ben ik wel even mee bezig geweest, omdat alles op het eerste oog er goed ui
 <img width="1171" alt="Schermafbeelding 2024-11-27 om 18 44 52" src="https://github.com/user-attachments/assets/f11d370c-23cc-420b-b277-8a01f0297a2c">
 
 
+De kaart werd correct weergegeven, maar de data laadden op een vreemde manier. Toen ik in de console het commando _npm run dev_ uitvoerde en de pagina via localhost opende, werd de data correct weergegeven. Echter, zodra ik de pagina ververste, verdween de data.
+
+Ik heb uitgebreid onderzocht waar dit aan kon liggen en op verschillende plekken console.log toegevoegd om het probleem te traceren. Alles leek naar goed te werken. Ik ben niet zeker of het refreshen van de pagina wellicht niet de bedoeling is, maar ik heb het probleem niet kunnen oplossen.
 
 
