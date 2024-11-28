@@ -56,8 +56,8 @@ ChatGPT suggereerde ook dat het probleem mogelijk opgelost kan zijn zodra ik de 
 Door de onregelmatige manier waarop de data op de kaart verschijnt, is het me ook nog niet gelukt om de filter volledig werkend te krijgen. Ik weet niet of het probleem verholpen is wanneer de pagina eenmaal gedeployed is, maar dat moet ik dan nog even uitproberen.
 
 
-
-
 ### Popup verbeteren
 Ervoor zorgen dat de leeftijd in de popup ook werd afgerond, was redelijk simpel. Hiervoor heb ik weer _Math.round()_ gebruikt en deze toegevoegd in de volgende code:_.bindPopup(`<b>${item.country}</b><br>Levensverwachting in ${selectedYear}: ${Math.round(lifeExpectancyYear)}`_
+
+Voor nu laat ik het hierbij en ben ik alsnog erg tevreden met het eindresultaat, zeker met mijn ervaring. Ik ga de pagina nu deployen en dan hoop ik dat het nog wat problemen kan verhelpen.
 
