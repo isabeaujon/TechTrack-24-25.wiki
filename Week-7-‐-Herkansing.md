@@ -17,8 +17,7 @@ Ook werd er in de feedback aangegeven dat de data in de barchart niet overeen kw
 
 <img width="530" alt="Schermafbeelding 2025-01-12 om 01 03 13" src="https://github.com/user-attachments/assets/bd3334cf-34f6-4e93-ba88-097f76b4c85e" />
 
-Ik heb eerst doormiddel van console.log gekeken of alles wel goed gelabeld was, dat bleek wel het geval. Doordat alles goed gelabeld was wist ik dat het niet een fout was in de data, dus ben ik gaan kijken naar de styling. De label-container stond op left: 40px;. Deze heb ik op left: 0px; gezet en toen was het probleem opgelost. 
-
+Ik heb eerst doormiddel van console.log gekeken of alles wel goed gelabeld was, dat bleek wel het geval. Doordat alles goed gelabeld was wist ik dat het niet een fout was in de data, dus ben ik gaan kijken naar de styling. De label-container stond op left: 40px;. Deze heb ik op left: 12px; gezet om het label beter uit te lijnen, en het probleem dat de eerste staaf leeg was was opgelost.
 
 
 <img width="584" alt="Schermafbeelding 2025-01-12 om 16 37 28" src="https://github.com/user-attachments/assets/83529733-4b25-47f3-b6a9-6a397e3510aa" />
