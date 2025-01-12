@@ -10,7 +10,19 @@ Ik heb hier erg lang aan gewerkt, maar uiteindelijk ontdekte ik wanneer het wel 
 
 Laura had tijdens de mondelinge sessie al naar mijn code gekeken, maar kon niet achterhalen wat de oorzaak was. Met behulp van ChatGPT heb ik vervolgens nog wat aanpassingen in mijn code gedaan en de applicatie opnieuw gedeployd. Hierdoor werd de data wel zichtbaar zodra de pagina volledig was geladen, wat eerst niet het geval was.
 
+Ook werd er in de feedback aangegeven dat de data in de barchart niet overeen kwam met de wereldkaart. Dit probleem kwam doordat de eerste staaf wel een waarde had maar geen land, waardoor alles 1 land achterliep. Zo had de eerste staaf de waarde van het land Afghanistan, maar stond het label Afghanistan in de tweede staaf, wat weer de waarde had van een ander land. 
+
+<img width="530" alt="Schermafbeelding 2025-01-12 om 01 03 13" src="https://github.com/user-attachments/assets/bd3334cf-34f6-4e93-ba88-097f76b4c85e" />
+
+Ik heb eerst doormiddel van console.log gekeken of alles wel goed gelabeld was, dat bleek wel het geval. Doordat alles goed gelabeld was wist ik dat het niet een fout was in de data, dus ben ik gaan kijken naar de styling. De label-container stond op left: 40px;. Deze heb ik op left: 0px; gezet en toen was het probleem opgelost. 
+
+<img width="584" alt="Schermafbeelding 2025-01-12 om 16 37 28" src="https://github.com/user-attachments/assets/83529733-4b25-47f3-b6a9-6a397e3510aa" />
+
+
 Als de link voor het eerst wordt geopend is dit zichtbaar:
 ![Schermafbeelding 2024-12-16 om 15 36 39](https://github.com/user-attachments/assets/ab699510-13a6-47da-a072-24875ade3d4d)
 
-![Schermafbeelding 2024-12-16 om 15 36 54](https://github.com/user-attachments/assets/d9e3b615-5ffe-4d33-82a9-dc733dc3e0e4)
+<img width="1421" alt="Schermafbeelding 2025-01-12 om 16 38 28" src="https://github.com/user-attachments/assets/0e611eee-b026-4924-9971-30c756cb1047" />
+
+
+
