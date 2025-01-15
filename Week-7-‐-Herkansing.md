@@ -22,6 +22,15 @@ Ik heb eerst doormiddel van console.log gekeken of alles wel goed gelabeld was, 
 
 <img width="584" alt="Schermafbeelding 2025-01-12 om 16 37 28" src="https://github.com/user-attachments/assets/83529733-4b25-47f3-b6a9-6a397e3510aa" />
 
+Kaartweergave aanpassen en dropdown-menu weghalen
+
+De kaart werkte niet goed en laadde steeds onregelmatig. Daardoor werkte het dropdown-menu ook niet goed, ik was hier al veel tijd aan kwijt en kwam er ook niet uit hoe ik het moest oplossen. Daarom is er besloten het dropdown-menu weg te halen en de kaart vast te zetten op het jaar 2022.
+
+Eerst heb ik de code voor het dropdown-menu verwijderd. De variabele voor het jaar stond al op 2022, dus dat hoefde ik niet aan te passen. In de tekst op de pagina heb ik ‘Geselecteerd jaar:’ veranderd naar ‘Levensverwachting in het jaar 2022’. En de intro van de pagina ook aangepast.
+
+Daarna heb ik de code nog bekeken om te zien of er onnodige dingen, zoals overbodige styling of variabelen en die weggehaald. 
+
+
 
 Als de link voor het eerst wordt geopend is dit zichtbaar:
 ![Schermafbeelding 2024-12-16 om 15 36 39](https://github.com/user-attachments/assets/ab699510-13a6-47da-a072-24875ade3d4d)
